@@ -5,7 +5,7 @@ include 'config.php';
 <html>
 
 <head>
-    <title>GDPS</title>
+    <title>GDPS</title>zOrixGDPS
     <link rel="stylesheet" type="text/css" href="files/style.css">
 </head>
 
