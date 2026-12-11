@@ -5,5 +5,5 @@ $tools = "toolspage";
 $demonlist = "demonlist";
 $youtube = "youtubeprofile";
 $discord = "discordserver";
-$about = "Write information about your GDPS and its features.";
+$about = "Spanish-speaking gdps and that's it, I think, or rather I'm too lazy to say everything xd.";
 ?>
