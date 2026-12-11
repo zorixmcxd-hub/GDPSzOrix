@@ -18,8 +18,8 @@ include 'config.php';
             <br>
             <br>
             <!-- Upper buttons -->
-            <a href="<?php echo $windows; ?>.zip"download><img src="files/windows.png" width="200" hspace="12"></a>
-            <a href="<?php echo $android; ?>.apk"download><img src="files/android.png" width="200" hspace="12"></a>
+            <a href="<?php echo $windows; ?>"download><img src="files/windows.png" width="200" hspace="12"></a>
+            <a href="<?php echo $android; ?>"download><img src="files/android.png" width="200" hspace="12"></a>
             <a href="<?php echo $tools; ?>"><img src="files/tools.png" width="200" hspace="12"></a>
             <!-- Add buttons below -->
         </div>
