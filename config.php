@@ -5,4 +5,4 @@ $tools = "https://zorixgdpsco.ps.fhgdps.com/dashboard/";
 $demonlist = "";
 $youtube = "https://www.youtube.com/@Its_meRarix";
 $discord = "https://discord.gg/aAxMubAYxb";
-$about = "Spanish-speaking gdps and that's it, I think, or rather I'm too lazy to say everyth
+$about = "Spanish-speaking GDPS where if I like your level I'll give you a rating and silver coins if you have them.";
