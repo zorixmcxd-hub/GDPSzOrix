@@ -1,9 +1,8 @@
 <?php
-$windows = "https://drive.google.com/file/d/1xr7wSrw4lSFXBP4gmub5xCc4AhNdpwXJ/view?usp=drivesdk"; //zip
-$android = "https://www.mediafire.com/file/89sh3cfulb8fp0g/zOrixGDPS-Android-2.2.apk/file"; //apk
+$windows = "https://drive.google.com/file/d/1MVZFR3qLUv53Nf8gp5Dg4kZQ-VdpiUsJ/view?usp=drivesdk"; //zip
+$android = "https://drive.google.com/file/d/1EF1n1ocBDFLR1tBApsE-PGB_SjiVCcQ0/view?usp=drivesdk"; //apk
 $tools = "https://zorixgdpsco.ps.fhgdps.com/dashboard/";
 $demonlist = "";
-$youtube = "https://www.youtube.com/@Its_meZorix";
-$discord = "";
-$about = "Spanish-speaking gdps and that's it, I think, or rather I'm too lazy to say everything xd.";
-?>
+$youtube = "https://www.youtube.com/@Its_meRarix";
+$discord = "https://discord.gg/aAxMubAYxb";
+$about = "Spanish-speaking gdps and that's it, I think, or rather I'm too lazy to say everyth
